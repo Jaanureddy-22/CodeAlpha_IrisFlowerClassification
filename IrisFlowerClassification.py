@@ -47,6 +47,7 @@ sepal_width = float(input("Sepal Width: "))
 petal_length = float(input("Petal Length: "))
 petal_width = float(input("Petal Width: "))
 
+
 # Create DataFrame for Input
 new_data = pd.DataFrame(
     [[sepal_length, sepal_width, petal_length, petal_width]],
