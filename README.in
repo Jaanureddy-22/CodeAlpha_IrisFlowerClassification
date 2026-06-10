@@ -1,0 +1,136 @@
+# 🌸 Iris Flower Classification using Machine Learning
+
+## 📌 Project Overview
+
+This project uses the famous Iris dataset to classify flowers into different species using the K-Nearest Neighbors (KNN) Machine Learning algorithm.
+
+The model is trained using flower measurements and can predict the species of a flower based on user input.
+
+---
+
+## 🎯 Objective
+
+To build a Machine Learning classification model that predicts the species of an Iris flower using:
+
+* Sepal Length
+* Sepal Width
+* Petal Length
+* Petal Width
+
+---
+
+## 🛠 Technologies Used
+
+* Python
+* Pandas
+* NumPy
+* Scikit-Learn
+* Matplotlib
+* Seaborn
+
+---
+
+## 🤖 Machine Learning Algorithm
+
+### K-Nearest Neighbors (KNN)
+
+KNN classifies a flower by looking at the nearest training examples and assigning the most common class among them.
+
+---
+
+## 📂 Project Structure
+
+```text
+irisflower-classification/
+│
+├── IRIS.csv
+├── IrisFlowerClassification.py
+└── README.md
+```
+
+---
+
+## 📊 Project Workflow
+
+1. Load Iris Dataset
+2. Data Preprocessing
+3. Feature Scaling using StandardScaler
+4. Train-Test Split
+5. Train KNN Model
+6. Evaluate Model Performance
+7. Generate Classification Report
+8. Generate Confusion Matrix
+9. Predict Flower Species from User Input
+
+---
+
+## 📈 Evaluation Metrics
+
+The model performance is evaluated using:
+
+* Accuracy Score
+* Classification Report
+
+Example:
+
+```text
+Accuracy: 97.78%
+```
+
+---
+
+## 🌼 Flower Classes
+
+The model predicts one of the following species:
+
+* Iris-setosa
+* Iris-versicolor
+* Iris-virginica
+
+---
+
+## ▶️ How to Run
+
+### Install Required Libraries
+
+```bash
+pip install pandas numpy scikit-learn matplotlib seaborn
+```
+
+### Run the Program
+
+```bash
+python IrisFlowerClassification.py
+```
+
+---
+
+## 🧪 Sample Input
+
+```text
+Sepal Length: 5.1
+Sepal Width: 3.5
+Petal Length: 1.4
+Petal Width: 0.2
+```
+
+### Sample Output
+
+```text
+Predicted Flower Species: Iris-setosa
+```
+
+
+---
+
+## 📚 What I Learned
+
+* Data preprocessing
+* Feature scaling
+* Train-test splitting
+* KNN classification
+* Accuracy evaluation
+* Classification report analysis
+* User input prediction
+
+
